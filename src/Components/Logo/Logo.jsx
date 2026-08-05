@@ -3,8 +3,9 @@ import logoImage from "../../assets/logo.png";
 
 const Logo = () => {
   return (
-    <div>
+    <div className="flex items-end">
       <img src={logoImage} alt="Logo" />
+      <h3 className="text-3xl font-bold -ms-2.5">Zapshift</h3>
     </div>
   );
 };
